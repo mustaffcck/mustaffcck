@@ -1,6 +1,6 @@
 # SA
 
-Şahsına münasır bilgisayar programcısı öğrencisi. hobi olarak her türlü kategoriden her türlü kodlar kod satıralrı seviyorum bu işi.
+Şahsına münasır bilgisayar programcısı öğrencisi. hobi olarak her türlü kategoriden her türlü kodlar ve kod satıralrı seviom bu sporu.
 
 ## Projeler
 
