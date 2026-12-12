@@ -1,6 +1,6 @@
-# Merhaba, ben Mustafa 👋
+# SA
 
-Bilgisayar programcılığı öğrencisiyim. Günlük işleri kolaylaştıran küçük araçlar ve donanımla çalışan projeler geliştiriyorum.
+Şahsına münasır bilgisayar programcısı öğrencisi. hobi olarak her türlü kategoriden her türlü kodlar kod satıralrı seviyorum bu işi.
 
 ## Projeler
 
