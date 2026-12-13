@@ -1,6 +1,6 @@
-# Merhaba, ben Mustafa 👋
+# SA
 
-Bilgisayar programcılığı öğrencisiyim. Aklıma gelen fikirleri çalışan koda ve donanım projelerine dönüştürmeyi seviyorum; yapay zekâ, görüntü işleme ve günlük işleri otomatikleştiren araçlar üzerinde çalışıyorum. 🛠️
+Bilgisayar programcılığı öğrencisi, aklıma gelen fikirleri çalışan koda ve donanım projelerine dönüştürüyom hobi olarak; yapay zekâ, görüntü işleme ve günlük işleri otomatikleştiren araçlar. 🛠️
 
 ## 🚀 Projeler
 
