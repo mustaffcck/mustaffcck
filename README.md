@@ -7,7 +7,6 @@ Bilgisayar programcılığı öğrencisi, aklıma gelen fikirleri çalışan kod
 ### Yapay zekâ
 | Proje | Açıklama |
 |---|---|
-| [REPOS](https://github.com/mustaffcck/REPOS) | Yüz doğrulamalı giriş, el/yüz hareketi algılama ve Gemini ile sesli sohbet eden yapay zekâ destekli kamera sistemi |
 | [martis](https://github.com/mustaffcck/martis) | Gemini destekli, Türkçe konuşan sesli yapay zekâ asistanı |
 | [ekran-asistani](https://github.com/mustaffcck/ekran-asistani) | Ekrandan alan seç, Gemini'ye sor: hata ne, çevir, özetle |
 
